@@ -1,0 +1,49 @@
+<footer class="bg-white py-16 px-8 w-full border-t border-gray-100 flex justify-center">
+   <div class="max-w-7xl w-full flex flex-col">
+      <div class="flex flex-col lg:flex-row justify-between gap-12 lg:gap-24 mb-16">
+         <div class="w-full lg:w-1/4">
+            <div class="flex items-center gap-2 mb-8">
+               <svg class="w-6 h-6 text-black" viewBox="0 0 24 24" fill="currentColor"><path d="M12,2L22,20H2L12,2Z"/></svg>
+               <span class="font-bold text-xl tracking-wide">Spine<span class="text-gray-400">Edge</span></span>
+            </div>
+            <div class="flex gap-4">
+               @for (social of socialLinks; track social.label) {
+                  <a href="#" [attr.aria-label]="social.label" class="w-8 h-8 rounded-full bg-gray-100 flex items-center justify-center text-gray-500 hover:text-black hover:bg-gray-200 transition">
+                     <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24">
+                        <path [attr.d]="social.icon"></path>
+                     </svg>
+                  </a>
+               }
+            </div>
+         </div>
+         
+         <div class="w-full lg:w-1/2 flex flex-wrap justify-between gap-8 text-sm text-gray-500">
+            @for (category of footerLinks; track category.title) {
+               <div>
+                  <h4 class="font-bold text-black mb-5 tracking-wide">{{ category.title }}</h4>
+                  <ul class="space-y-3 font-medium">
+                     @for (link of category.links; track link) {
+                        <li><a href="#" class="hover:text-black transition">{{ link }}</a></li>
+                     }
+                  </ul>
+               </div>
+            }
+         </div>
+         
+         <div class="w-full lg:w-1/4 mt-2 lg:mt-0">
+            <h4 class="font-bold text-black mb-5 tracking-wide text-sm">Join our newsletter</h4>
+            <div class="flex border border-gray-300 rounded-full overflow-hidden p-[2px] w-full mt-2">
+               <input type="email" placeholder="example@email.com" class="w-full bg-transparent focus:outline-none text-xs text-gray-700 px-4">
+               <button class="bg-black text-white w-8 h-8 flex-shrink-0 rounded-full flex items-center justify-center hover:bg-gray-800 transition">
+                 <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3"></path></svg>
+               </button>
+            </div>
+         </div>
+      </div>
+      
+      <div class="border-t border-gray-200 pt-8 flex flex-col md:flex-row justify-between text-xs text-gray-500 font-medium">
+         <p>© 2026 SpineEdge. All right reserved</p>
+         <div class="flex gap-8 mt-4 md:mt-0"><a href="#" class="hover:text-black">Terms & Conditions</a><a href="#" class="hover:text-black">Privacy Agreement</a></div>
+      </div>
+   </div>
+</footer>

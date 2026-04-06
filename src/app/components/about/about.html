@@ -1,0 +1,38 @@
+<section class="bg-[#0b0c10] text-white py-24 overflow-hidden relative">
+  <div class="max-w-7xl mx-auto px-8 flex flex-col lg:flex-row items-center justify-between gap-16 relative z-10">
+     <div class="lg:w-1/2">
+        <span class="text-xs uppercase font-bold text-gray-400 tracking-widest flex items-center gap-4"><span class="w-8 h-px bg-gray-500"></span> About Us</span>
+        <h2 class="text-5xl lg:text-6xl font-bold mt-6 leading-[1.1] tracking-tight text-white mb-8">Healthy Smiles<br/>Start From Here In<br/>Dentist.</h2>
+        <p class="text-gray-400 max-w-sm mb-12 text-sm leading-relaxed tracking-wide">
+           We understand the impact dental issues can have on overall preventive care and treatments for all forms of dental and gum diseases.
+        </p>
+        <div class="flex items-center gap-6">
+           <button class="bg-white text-black px-8 py-3.5 rounded-full font-bold text-sm tracking-wide hover:bg-gray-200 transition">Book About Us</button>
+           <svg class="w-24 text-white opacity-40" viewBox="0 0 100 30" fill="none" stroke="currentColor">
+              <path d="M0,15 Q30,30 50,15 T100,15" stroke-width="2" fill="transparent"/>
+              <path d="M90,10 L100,15 L90,20" stroke-width="2" fill="transparent"/>
+           </svg>
+        </div>
+     </div>
+     <div class="lg:w-1/2 relative flex justify-end items-center right-0">
+        <img src="/dentist_lab.png" alt="Dentist lab" class="w-[350px] h-[450px] object-cover rounded-3xl relative z-10 shadow-2xl" />
+        
+        <!-- Video play icon overlay over image -->
+        <div class="absolute bottom-12 left-10 z-20 bg-white/20 backdrop-blur-md rounded-full w-24 h-24 flex items-center justify-center p-2 border border-white/20">
+          <div class="w-full h-full bg-white text-black rounded-full flex items-center justify-center text-[10px] font-bold text-center leading-tight uppercase relative">
+            <span class="absolute tracking-widest" style="transform: rotate(-30deg);">How to</span>
+            <svg class="w-5 h-5 absolute z-30" viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg>
+          </div>
+        </div>
+
+        <div class="absolute -right-16 md:-right-8 flex flex-col gap-14 mr-16 lg:mr-0 z-0 lg:z-20">
+           @for (stat of aboutStats; track stat.label) {
+              <div>
+                 <h3 class="text-4xl font-extrabold tracking-tighter">{{ stat.value }}</h3>
+                 <p class="text-xs text-gray-400 font-medium tracking-wide mt-1">{{ stat.label }}</p>
+              </div>
+           }
+        </div>
+     </div>
+  </div>
+</section>

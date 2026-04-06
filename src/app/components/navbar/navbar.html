@@ -1,0 +1,25 @@
+<nav class="flex justify-between items-center py-4 px-8 w-full max-w-7xl mx-auto bg-white sticky top-0 z-50">
+  <div class="flex items-center gap-2">
+    <!-- Logo -->
+    <svg class="w-6 h-6 text-black" viewBox="0 0 24 24" fill="currentColor">
+      <path d="M12,2L22,20H2L12,2Z"/>
+    </svg>
+    <span class="font-bold text-xl tracking-wide">Spine<span class="text-gray-400">Edge</span></span>
+  </div>
+  <ul class="hidden md:flex items-center gap-8 text-sm font-medium text-gray-500">
+    @for (link of navLinks; track link.label) {
+      <li 
+        [class.text-black]="link.active" 
+        [class.font-semibold]="link.active"
+        class="uppercase cursor-pointer hover:text-black transition-colors duration-200">
+        {{ link.label }}
+      </li>
+    }
+  </ul>
+  <div class="flex items-center gap-4 text-sm font-medium text-gray-700">
+    <span class="hidden lg:block border-r border-gray-300 pr-4">+1 (800) 123-4567</span>
+    <button class="p-2 pt-1 border border-gray-200 rounded-full hover:bg-gray-100 transition flex items-center justify-center">
+      <svg class="w-4 h-4 text-gray-600 font-bold" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z"></path></svg>
+    </button>
+  </div>
+</nav>
